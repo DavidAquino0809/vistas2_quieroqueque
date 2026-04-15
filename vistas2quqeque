@@ -1,0 +1,3 @@
+create view clientes_oriundo as select c.nombre, c.apellido, ci.nombre from clientes c join ciudades ci on c.localidad = ci.id;
+select * from clientes_oriundo where localidad in (select ciudad from ciudades where nombre = "santa fe" );
+create view ciudadess as select * from ciudades c join provincias p c.provincia = p.id;
