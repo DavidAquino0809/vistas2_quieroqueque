@@ -1,3 +1,6 @@
 create view clientes_oriundo as select c.nombre, c.apellido, ci.nombre from clientes c join ciudades ci on c.localidad = ci.id;
 select * from clientes_oriundo where localidad in (select ciudad from ciudades where nombre = "santa fe" );
-create view ciudadess as select * from ciudades c join provincias p c.provincia = p.id;
+create view ciudades as select * from ciudades c join provincias p c.provincia = p.id;
+create view cantidad_ciudades as select * provinicia p join ciudades ci on count(p.id = ci.id_provincia);
+create view stock as select * from producto where stock == 0;
+
